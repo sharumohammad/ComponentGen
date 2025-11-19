@@ -1,0 +1,1 @@
+export const BACKEND_URL = "https://component-gen-2aiu.vercel.app";
